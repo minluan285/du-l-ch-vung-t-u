@@ -1,0 +1,110 @@
+.conmeo {
+	padding-left: 550px;
+}
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+header{
+    background-image:url("../images/vungtau.jpg");
+    color:yellow;
+    text-align:center;
+    padding:20px;
+}
+
+.logo{
+    width:200px;
+}
+
+nav{
+    margin-top:10px;
+}
+nav a{
+    text-decoration:none;
+    color:white;
+    padding:10px 20px;
+    background:#004d99;
+    margin:5px;
+    border-radius:5px;
+}
+
+nav a:hover{
+    background:orange;
+}
+.intro {
+	text-align: center; 
+}
+.content{
+    width:80%;
+    margin:auto;
+    padding:20px;
+    text-align:center;
+    background:white;
+}
+
+.content img{
+    border-radius:10px;
+}
+.content img:hover{
+	border-radius:15px;
+    transition:0.5s;
+	transform:scale(1.1);
+    box-shadow:0 0 20px lightblue;
+}
+.khung-lienhe{
+    width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+
+    background: #ffffff;
+    border: 3px solid #00A5EF;
+    border-radius: 15px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.khung-lienhe h2{
+    text-align: center;
+    color: #0077cc;
+}
+
+.khung-lienhe input,
+.khung-lienhe select,
+.khung-lienhe textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.khung-lienhe input[type="submit"]{
+    background: #0077cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.khung-lienhe input[type="submit"]:hover{
+    background: orange;
+}
+form{
+    width:400px;
+    margin:auto;
+    text-align:left;
+    border:2px solid #ccc;
+    padding:20px;
+    background:#eef;
+}
+
+footer{
+    background:#5D9FFA;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
